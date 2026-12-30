@@ -1,41 +1,33 @@
-# Website
+# Sankar Sundaram — Data Engineering Knowledge Base
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+Personal site, Data Engineering Knowledge Base, and Field Notes blog built with [Docusaurus](https://docusaurus.io/) and deployed to [https://msankar17.github.io](https://msankar17.github.io).
 
 ## Installation
 
 ```bash
-yarn
+npm install
 ```
 
 ## Local Development
 
 ```bash
-yarn start
+npm start
 ```
 
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
+Starts a local development server at `http://localhost:3000/` with live reload.
 
 ## Build
 
 ```bash
-yarn build
+npm run build
 ```
 
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
+Generates static production files into the `build/` directory. You can preview the production build locally with:
+
+```bash
+npm run serve
+```
 
 ## Deployment
 
-Using SSH:
-
-```bash
-USE_SSH=true yarn deploy
-```
-
-Not using SSH:
-
-```bash
-GIT_USER=<Your GitHub username> yarn deploy
-```
-
-If you are using GitHub pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+Pushing to `main` automatically builds and deploys the site to GitHub Pages via `.github/workflows/deploy.yml`. Make sure **Settings → Pages → Source** is set to **GitHub Actions** in the `msankar17.github.io` repository.

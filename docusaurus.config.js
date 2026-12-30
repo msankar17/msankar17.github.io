@@ -8,10 +8,9 @@ import {themes as prismThemes} from 'prism-react-renderer';
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
-// GitHub Pages deploy target. Update REPO_NAME once the GitHub repo is created
-// (it must match the repo name exactly, including case).
+// GitHub Pages deploy target (user site served at https://msankar17.github.io/).
 const GITHUB_USER = 'msankar17';
-const REPO_NAME = 'data-engineering-notes';
+const REPO_NAME = 'msankar17.github.io';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -26,13 +25,12 @@ const config = {
 
   // Set the production url of your site here
   url: `https://${GITHUB_USER}.github.io`,
-  // Set the /<baseUrl>/ pathname under which your site is served
-  // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: `/${REPO_NAME}/`,
+  // User/organization GitHub Pages repos (<user>.github.io) are served from the root path.
+  baseUrl: '/',
 
-  // GitHub pages deployment config.
-  organizationName: GITHUB_USER, // Usually your GitHub org/user name.
-  projectName: REPO_NAME, // Usually your repo name.
+  // GitHub pages deployment config (deployed via .github/workflows/deploy.yml on push to main).
+  organizationName: GITHUB_USER,
+  projectName: REPO_NAME,
   deploymentBranch: 'gh-pages',
   trailingSlash: false,
 
