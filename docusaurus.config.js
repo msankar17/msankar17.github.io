@@ -14,7 +14,7 @@ const REPO_NAME = 'msankar17.github.io';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'Data Engineering Knowledge Base',
+  title: 'Data & AI Engineering Knowledge Base',
   tagline: 'Notes and field guides from 20+ years building data platforms',
   favicon: 'img/favicon.ico',
 
@@ -73,6 +73,18 @@ const config = {
     ],
   ],
 
+  plugins: [
+    [
+      '@docusaurus/plugin-content-docs',
+      {
+        id: 'ai',
+        path: 'ai-docs',
+        routeBasePath: 'ai',
+        sidebarPath: './sidebarsAi.js',
+      },
+    ],
+  ],
+
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
@@ -91,7 +103,14 @@ const config = {
             type: 'docSidebar',
             sidebarId: 'knowledgeBaseSidebar',
             position: 'left',
-            label: 'Data Engineering Notes',
+            label: 'Data Engineering',
+          },
+          {
+            type: 'docSidebar',
+            docsPluginId: 'ai',
+            sidebarId: 'aiKnowledgeSidebar',
+            position: 'left',
+            label: 'AI Engineering',
           },
           {to: '/blog', label: 'Field Notes', position: 'left'},
           {
@@ -113,7 +132,8 @@ const config = {
             title: 'Site',
             items: [
               {label: 'About', to: '/'},
-              {label: 'Data Engineering Notes', to: '/docs/foundations/pipeline-overview'},
+              {label: 'Data Engineering', to: '/docs/foundations/pipeline-overview'},
+              {label: 'AI Engineering', to: '/ai/foundations/ai-layers'},
               {label: 'Field Notes (Blog)', to: '/blog'},
             ],
           },

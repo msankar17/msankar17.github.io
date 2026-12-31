@@ -32,7 +32,12 @@ function HomepageHeader() {
               <Link
                 className={clsx('button button--lg', styles.primaryButton)}
                 to="/docs/foundations/pipeline-overview">
-                Explore the Data Engineering Notes
+                Data Engineering
+              </Link>
+              <Link
+                className={clsx('button button--lg', styles.accentButton)}
+                to="/ai/foundations/ai-layers">
+                AI Engineering
               </Link>
               <Link
                 className={clsx(
@@ -40,7 +45,7 @@ function HomepageHeader() {
                   styles.secondaryButton,
                 )}
                 to="https://www.linkedin.com/in/sankar-sundaram-2028103b/">
-                Connect on LinkedIn
+                LinkedIn
               </Link>
             </div>
           </div>
@@ -110,12 +115,23 @@ export default function Home() {
               </p>
               <p>
                 This site is where I keep organizing what I learn &mdash; a
-                running knowledge base on data ingestion, processing,
-                storage, governance, and the cloud platforms (AWS,
-                Databricks, Snowflake, Azure) that data engineering teams
-                build on, plus a blog for shorter, more current thinking. Use
-                the <strong>Data Engineering Notes</strong> link above to
-                browse it.
+                running{' '}
+                <Link to="/docs/foundations/pipeline-overview">
+                  <strong>Data Engineering</strong>
+                </Link>{' '}
+                knowledge base covering ingestion, processing, storage,
+                governance, and the cloud platforms (AWS, Databricks,
+                Snowflake, Azure), alongside a growing{' '}
+                <Link to="/ai/foundations/ai-layers">
+                  <strong>AI Engineering</strong>
+                </Link>{' '}
+                section mapping the layers of production AI systems (from
+                post-training and model gateways to context engineering,
+                agents, evals, and LLMOps), plus{' '}
+                <Link to="/blog">
+                  <strong>Field Notes</strong>
+                </Link>{' '}
+                for shorter, more current thinking.
               </p>
             </div>
           </div>
